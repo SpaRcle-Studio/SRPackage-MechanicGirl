@@ -305,7 +305,7 @@ use numeric depth: false
 											-i:4023226607076117340
 										-o:rig
 											-v:id
-												-s:AnimationsCollection/Rig/FortniteHumanoid.rig
+												-s:Packages/Animations Collection/Rig/FortniteHumanoid.rig
 							-k:i
 								-o:d
 									-v:type
@@ -334,7 +334,7 @@ use numeric depth: false
 													-v:entityId
 														-i:2827530084496414689
 										-v:graph
-											-s:AnimationsCollection/Humanoid/Locomotion.animator
+											-s:Packages/Animations Collection/Humanoid/Locomotion.animator
 							-k:i
 								-o:d
 									-v:type
@@ -411,7 +411,7 @@ use numeric depth: false
 						-v:tag
 							-s:Player
 						-v:name
-							-s:MechanicGirl/SK_MechanicGirl_03
+							-s:Packages/Mechanic Girl/SK_MechanicGirl_03
 						-a:children
 							-k:i
 								-o:d
@@ -3505,7 +3505,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_F_BaseColor_Uncensored.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3513,7 +3513,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_Normal_01.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_Normal_01.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3521,7 +3521,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_SSS.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_SSS.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3529,12 +3529,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_Roughness.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_Roughness.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:4023226607076117340
 																		-v:meshPath
-																			-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																			-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																		-o:bounds
 																			-o:min
 																				-v:x
@@ -3605,7 +3605,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_F_BaseColor_Uncensored.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3613,7 +3613,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_Normal_01.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_Normal_01.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3621,7 +3621,7 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:MechanicGirl/T_BODY_SSS.PNG
+																											-s:Packages/Mechanic Girl/T_BODY_SSS.PNG
 																								-k:i
 																									-o:d
 																										-v:id
@@ -3632,7 +3632,7 @@ use numeric depth: false
 																			-v:entityId
 																				-i:4023226607076117340
 																		-v:meshPath
-																			-s:MechanicGirl/SK_MechanicGirl_Nude.FBX
+																			-s:Packages/Mechanic Girl/SK_MechanicGirl_Nude.FBX
 																		-o:bounds
 																			-o:min
 																				-v:x
@@ -3707,7 +3707,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3715,7 +3715,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3723,12 +3723,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_GLOVES.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_GLOVES.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -3800,7 +3800,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3808,7 +3808,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3816,12 +3816,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_PANTS.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_PANTS.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -3885,7 +3885,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3893,7 +3893,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3901,12 +3901,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_SCARF.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_SCARF.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -3970,7 +3970,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_SHOES_BaseColor__02.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_SHOES_BaseColor__02.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3978,7 +3978,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_SHOES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_SHOES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -3986,12 +3986,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_SHOES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_SHOES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_SHOES.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_SHOES.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4063,7 +4063,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4071,7 +4071,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4079,12 +4079,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_TOP.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_TOP.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4156,7 +4156,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4164,7 +4164,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4172,12 +4172,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_ELBOWS.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_ELBOWS.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4241,7 +4241,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4249,7 +4249,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4257,12 +4257,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_BELT.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_BELT.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4334,7 +4334,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_BaseColor_Orange.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4342,7 +4342,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Normal.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4350,12 +4350,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_MECHANICGIRL_CLOTHES_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MECHANICGIRL_SHIRT.FBX
+																							-s:Packages/Mechanic Girl/SK_MECHANICGIRL_SHIRT.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4446,7 +4446,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_F_BaseColor_06.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_F_BaseColor_06.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4454,7 +4454,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_Normal_01.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_Normal_01.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4462,7 +4462,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_SSS.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_SSS.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4470,12 +4470,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_F_Roughness.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_F_Roughness.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:7
 																						-o:bounds
@@ -4560,7 +4560,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_MIST_noAO_BaseColor_04.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_MIST_noAO_BaseColor_04.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4568,12 +4568,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_Emissive_01.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_Emissive_01.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:5
 																						-o:bounds
@@ -4658,7 +4658,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_MIST_noAO_BaseColor_04.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_MIST_noAO_BaseColor_04.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4666,12 +4666,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_Emissive_01.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_Emissive_01.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:6
 																						-o:bounds
@@ -4790,7 +4790,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_ambient.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_ambient.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4798,7 +4798,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_specular.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_specular.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4806,7 +4806,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_translucency.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_translucency.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4814,7 +4814,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_depth.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_depth.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4822,7 +4822,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_alpha.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_alpha.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4830,7 +4830,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_root.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_root.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4838,7 +4838,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_wind.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_wind.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4846,7 +4846,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_direction.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_direction.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4854,7 +4854,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_albedo.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_albedo.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4862,7 +4862,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_ID.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_ID.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -4870,12 +4870,12 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_normal.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_normal.PNG
 																										-o:skeleton
 																											-v:entityId
 																												-i:4023226607076117340
 																										-v:meshPath
-																											-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																											-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																										-v:meshId
 																											-i:1
 																										-o:bounds
@@ -4952,12 +4952,12 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/T_LASHES_05.PNG
+																																			-s:Packages/Mechanic Girl/T_LASHES_05.PNG
 																										-o:skeleton
 																											-v:entityId
 																												-i:4023226607076117340
 																										-v:meshPath
-																											-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																											-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																										-v:meshId
 																											-i:4
 																										-o:bounds
@@ -5056,7 +5056,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_F_BaseColor_06.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_F_BaseColor_06.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5064,7 +5064,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_Normal_01.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_Normal_01.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5072,7 +5072,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_HEAD_SSS.PNG
+																															-s:Packages/Mechanic Girl/T_HEAD_SSS.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5083,7 +5083,7 @@ use numeric depth: false
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:7
 																			-k:i
@@ -5145,7 +5145,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_MIST_noAO_BaseColor_04.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_MIST_noAO_BaseColor_04.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5153,12 +5153,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_Emissive_01.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_Emissive_01.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:5
 																			-k:i
@@ -5220,7 +5220,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_MIST_noAO_BaseColor_04.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_MIST_noAO_BaseColor_04.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5228,12 +5228,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:MechanicGirl/T_EYES_Emissive_01.PNG
+																															-s:Packages/Mechanic Girl/T_EYES_Emissive_01.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:4023226607076117340
 																						-v:meshPath
-																							-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																							-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																						-v:meshId
 																							-i:6
 																		-v:name
@@ -5337,7 +5337,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_ambient.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_ambient.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5345,7 +5345,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_specular.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_specular.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5353,7 +5353,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_translucency.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_translucency.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5361,7 +5361,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_depth.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_depth.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5369,7 +5369,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_alpha.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_alpha.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5377,7 +5377,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_root.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_root.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5385,7 +5385,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_wind.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_wind.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5393,7 +5393,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_direction.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_direction.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5401,7 +5401,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_albedo.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_albedo.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5409,7 +5409,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_ID.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_ID.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5417,12 +5417,12 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/Hair/Straight/T_HAIR_STRAIGHT_normal.PNG
+																																			-s:Packages/Mechanic Girl/Hair/Straight/T_HAIR_STRAIGHT_normal.PNG
 																										-o:skeleton
 																											-v:entityId
 																												-i:4023226607076117340
 																										-v:meshPath
-																											-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																											-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																										-v:meshId
 																											-i:1
 																						-v:name
@@ -5484,12 +5484,12 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:MechanicGirl/T_LASHES_05.PNG
+																																			-s:Packages/Mechanic Girl/T_LASHES_05.PNG
 																										-o:skeleton
 																											-v:entityId
 																												-i:4023226607076117340
 																										-v:meshPath
-																											-s:MechanicGirl/SK_MechanicGirl_03.FBX
+																											-s:Packages/Mechanic Girl/SK_MechanicGirl_03.FBX
 																										-v:meshId
 																											-i:4
 																						-v:name

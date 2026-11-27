@@ -295,7 +295,7 @@ use numeric depth: false
 					-v:name
 						-s:Mechanic Girl
 					-v:prefab
-						-s:MechanicGirl/Girl.prefab
+						-s:Packages/Mechanic Girl/Girl.prefab
 					-o:transform
 						-v:type
 							-s:Transform3D
