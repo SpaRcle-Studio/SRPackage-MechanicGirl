@@ -1,0 +1,13 @@
+sra format
+use tabs: true
+0-r:Root
+	1-o:asset
+		2-v:type
+			3-s:ProjectSettings
+		2-o:ptr
+			3-v:projectName
+				4-s:MechanicGirl
+			3-a:packages
+				4-k:i
+					5-v:d
+						6-s:Animations Collection
