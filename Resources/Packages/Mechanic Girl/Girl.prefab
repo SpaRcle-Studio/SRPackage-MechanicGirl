@@ -50,7 +50,7 @@ use numeric depth: false
 									-s:WalkSpeed
 								-o:second
 									-v:typeInfo
-										-s:Arithmetic.float
+										-s:float
 									-v:float
 										-f:4
 							-k:item
@@ -58,7 +58,7 @@ use numeric depth: false
 									-s:Camera
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3774519921700400542
 									-v:typeName
@@ -68,7 +68,7 @@ use numeric depth: false
 									-s:RunSpeed
 								-o:second
 									-v:typeInfo
-										-s:Arithmetic.float
+										-s:float
 									-v:float
 										-f:10
 							-k:item
@@ -76,7 +76,7 @@ use numeric depth: false
 									-s:Animator
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3994431057642410439
 									-v:typeName
@@ -86,7 +86,7 @@ use numeric depth: false
 									-s:HeadModel
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:4291032275102761000
 									-v:typeName
@@ -96,7 +96,7 @@ use numeric depth: false
 									-s:HeadBone
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3649400130990012633
 									-v:typeName
@@ -106,7 +106,7 @@ use numeric depth: false
 									-s:Body
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:4576157519027742504
 									-v:typeName
@@ -127,7 +127,7 @@ use numeric depth: false
 									-s:RaySource
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3774519921700400542
 									-v:typeName
@@ -137,7 +137,7 @@ use numeric depth: false
 									-s:MineSphere
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3203643877142540040
 									-v:typeName
@@ -163,128 +163,37 @@ use numeric depth: false
 						-o:data
 							-o:camera
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:3774519921700400542
 							-o:body
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:4576157519027742504
 							-o:headModel
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:4291032275102761000
 							-o:headBone
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:3649400130990012633
-							-o:walkSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:4
-							-o:runSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:10
-							-o:jumpSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:5
-							-o:mouseSensitivity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0.1
-							-o:cameraFollowSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:1
-							-o:skinWidth
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0.01
-							-o:rotationSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:5
-							-o:onlyPlayMode
-								-v:type
-									-s:Arithmetic.bool
-								-v:scriptType
-									-s:bool
-								-v:value
-									-b:false
 							-o:m_cursorLock
 								-v:type
-									-s:Object.CursorLock
+									-s:CursorLock
 								-v:scriptType
 									-s:CursorLock
-							-o:m_verticalVelocity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_cameraPitch
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_cameraYaw
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_bodyYawTarget
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:gravity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:9.81
 		-v:name
 			-s:Girl
 		-a:children
