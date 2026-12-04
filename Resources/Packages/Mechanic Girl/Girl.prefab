@@ -242,8 +242,11 @@ use numeric depth: false
 												-o:d
 													-v:entityId
 														-i:2827530084496414689
-										-v:graph
-											-s:Packages/Animations Collection/Humanoid/Locomotion.animator
+										-o:animationGraph
+											-v:mode
+												-s:File
+											-v:path
+												-s:Packages/Animations Collection/Humanoid/Locomotion.animator
 							-k:i
 								-o:d
 									-v:type
